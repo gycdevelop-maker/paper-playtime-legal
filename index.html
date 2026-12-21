@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Playtime — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Paper Playtime Android app: ten pencil-and-paper games that play offline, and the optional rewarded video ad.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✏️</text></svg>">
+<style>
+  :root {
+    --bg: #f7f5ee;
+    --surface: #fffdf7;
+    --text: #1b1f2a;
+    --muted: #5b6274;
+    --border: #e3ded0;
+    --accent: #2f5fc4;
+    --accent-soft: #e8eefc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14161c;
+      --surface: #1c1f27;
+      --text: #eceef3;
+      --muted: #a4abb9;
+      --border: #2c303b;
+      --accent: #8fb2ff;
+      --accent-soft: #1e2740;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14161c;
+    --surface: #1c1f27;
+    --text: #eceef3;
+    --muted: #a4abb9;
+    --border: #2c303b;
+    --accent: #8fb2ff;
+    --accent-soft: #1e2740;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  header { margin-bottom: 2rem; }
+  .kicker {
+    display: inline-block;
+    font-size: .75rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: .3rem .7rem;
+    margin-bottom: .9rem;
+  }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.1rem); line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.15rem; margin: 2.2rem 0 .6rem; }
+  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  p, li { color: var(--text); }
+  .lede { color: var(--muted); margin: 0; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.1rem 1.2rem;
+    margin: 1.5rem 0;
+  }
+  .card h2 { margin-top: 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  .meta { color: var(--muted); font-size: .875rem; margin-top: 2.5rem; border-top: 1px solid var(--border); padding-top: 1rem; }
+  .langbar { display: flex; gap: .5rem; justify-content: flex-end; margin-bottom: 1.5rem; }
+  .langbar button {
+    font: inherit;
+    font-size: .8rem;
+    cursor: pointer;
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: .3rem .8rem;
+  }
+  .langbar button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+  [hidden] { display: none !important; }
+  code { background: var(--accent-soft); border-radius: 5px; padding: .1rem .35rem; font-size: .9em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="langbar">
+    <button type="button" id="btn-en" aria-pressed="true">English</button>
+    <button type="button" id="btn-es" aria-pressed="false">Español</button>
+  </div>
+
+  <!-- ================= ENGLISH ================= -->
+  <main id="doc-en" lang="en">
+    <header>
+      <span class="kicker">Privacy Policy</span>
+      <h1>Paper Playtime</h1>
+      <p class="lede">Ten pencil-and-paper games for Android, played offline. This page explains what the app does — and does not — do with your information.</p>
+    </header>
+
+    <div class="card">
+      <h2>The short version</h2>
+      <ul>
+        <li><strong>No account, no sign-in.</strong> There is nothing to register and nothing to log in to.</li>
+        <li><strong>We collect nothing.</strong> We have no server of ours, no analytics and no tracking SDK of ours.</li>
+        <li><strong>Your games stay on your phone.</strong> Scores and statistics are kept in the app's private storage and are deleted when you uninstall it.</li>
+        <li><strong>Every game plays offline.</strong> The only thing that uses the internet is the optional rewarded video.</li>
+        <li><strong>The only third party is Google AdMob</strong>, for that rewarded video, and the video only plays when you tap to watch it.</li>
+      </ul>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>Paper Playtime is published by <strong>gycdevelop-maker</strong>, an independent developer. For anything in this policy you can write to <a href="mailto:gycdevelop@gmail.com">gycdevelop@gmail.com</a>.</p>
+
+    <h2>2. What the app does with your information</h2>
+
+    <h3>Scores and statistics</h3>
+    <p>The app keeps a small record on your device: your wins, losses and draws against the computer per game, how many Play &amp; Pass games you have played, and how many games have been finished since the last rewarded video. This is stored locally in the app's own storage (a local database the Android system keeps private to the app). It never leaves your phone, and uninstalling the app removes it.</p>
+
+    <h3>Your settings</h3>
+    <p>The app remembers whether you muted the sound. That preference is also stored locally.</p>
+
+    <h3>What we do not collect</h3>
+    <ul>
+      <li>No name, email address, phone number or any other account detail — there is no account.</li>
+      <li>No location data, contacts, calendar, photos, camera or microphone access.</li>
+      <li>No usage analytics, no crash reports and no advertising from us.</li>
+      <li>No game data leaves the device: there is no online play, no leaderboard and no cloud save.</li>
+    </ul>
+
+    <h2>3. Advertising</h2>
+    <p>Paper Playtime is free, and it stays free thanks to <strong>Google AdMob</strong>. The app shows one kind of ad: an <strong>optional rewarded video</strong>. After five finished games the app <em>offers</em> a video that unlocks five more games; you can decline and nothing else in the app changes. There are no banner ads, no videos that interrupt a game in progress, and no ads at all during the first games.</p>
+    <p>To serve and measure that video, Google and its advertising partners may collect and process:</p>
+    <ul>
+      <li>your device's advertising identifier (Advertising ID) and other device identifiers;</li>
+      <li>your IP address, and an approximate location derived from it;</li>
+      <li>technical data about the device and the app (model, operating system version, language, app version);</li>
+      <li>that an ad was requested, shown, completed or dismissed.</li>
+    </ul>
+    <p>This data is collected by Google as an independent controller, not by us: we only see aggregate, anonymous earnings reports. See <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
+    <p><strong>Your choices.</strong> You can reset or delete your Advertising ID, and opt out of personalised advertising, in Android: <em>Settings → Privacy → Ads</em> (the wording varies by device). On Android 12 and newer you can delete the Advertising ID entirely, which stops personalised advertising. You can also simply not tap "Watch a video": every game keeps working without it.</p>
+    <p><strong>EEA, UK and Switzerland.</strong> Where consent is required by law, personalised advertising depends on the consent you give in the dialog shown by Google's consent tools, and you can change or withdraw it there at any time.</p>
+
+    <h2>4. Permissions the app asks for</h2>
+    <ul>
+      <li><strong>Internet and network state:</strong> to load the rewarded video.</li>
+      <li><strong>Advertising ID (<code>AD_ID</code>):</strong> used by Google's ads SDK, described above.</li>
+    </ul>
+    <p>The app does not request access to your camera, microphone, contacts, precise location or files.</p>
+
+    <h2>5. Sharing</h2>
+    <p>We do not sell your data and we do not share it with anyone, because we do not hold it. The only third party involved is Google, through the AdMob SDK described above. Play &amp; Pass mode passes the phone between two people in the same room; nothing about it goes online.</p>
+
+    <h2>6. Children</h2>
+    <p>Paper Playtime is a general-purpose collection of classic games and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided information through the advertising SDK, contact us and we will pass the request on to Google.</p>
+
+    <h2>7. Security and retention</h2>
+    <p>Your scores and settings live in the app's private storage on your device, protected by Android's app sandbox. We keep nothing, so there is nothing for us to retain or lose. Data held by Google for advertising is retained according to Google's own policies.</p>
+
+    <h2>8. Your rights</h2>
+    <p>Because we hold no personal data about you, there is nothing for us to export, correct or delete on your behalf — uninstalling the app removes everything from your device. For data held by Google for advertising, use the Google privacy controls linked above. If you are in the EEA, the UK, Switzerland, California or another region with data-protection rights, you can still contact us at <a href="mailto:gycdevelop@gmail.com">gycdevelop@gmail.com</a> and we will help where we can.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes, the "last updated" date at the top changes with it, and material changes will be noted in the app's release notes on Google Play. Continued use of the app after a change means you accept the updated policy.</p>
+
+    <h2>10. Contact</h2>
+    <p>gycdevelop-maker — <a href="mailto:gycdevelop@gmail.com">gycdevelop@gmail.com</a></p>
+
+    <p class="meta">Paper Playtime · <code>com.ivor.paperplaytime</code> · Privacy policy last updated 21 December 2026.</p>
+  </main>
+
+  <!-- ================= ESPAÑOL ================= -->
+  <main id="doc-es" lang="es" hidden>
+    <header>
+      <span class="kicker">Política de privacidad</span>
+      <h1>Paper Playtime</h1>
+      <p class="lede">Diez juegos clásicos de lápiz y papel para Android, para jugar sin conexión. Esta página explica qué hace la app con tu información — y qué no hace.</p>
+    </header>
+
+    <div class="card">
+      <h2>Resumen</h2>
+      <ul>
+        <li><strong>Sin cuenta y sin inicio de sesión.</strong> No hay nada que registrar ni con lo que entrar.</li>
+        <li><strong>No recogemos nada.</strong> No tenemos servidor propio, ni analítica, ni SDK de seguimiento nuestro.</li>
+        <li><strong>Tus partidas se quedan en tu móvil.</strong> Las puntuaciones y estadísticas se guardan en el almacenamiento privado de la app y se borran al desinstalarla.</li>
+        <li><strong>Todos los juegos funcionan sin conexión.</strong> Lo único que usa internet es el vídeo recompensado, que es opcional.</li>
+        <li><strong>El único tercero es Google AdMob</strong>, por ese vídeo recompensado, y el vídeo solo se reproduce cuando pulsas para verlo.</li>
+      </ul>
+    </div>
+
+    <h2>1. Quiénes somos</h2>
+    <p>Paper Playtime la publica <strong>gycdevelop-maker</strong>, un desarrollador independiente. Para cualquier cosa relacionada con esta política puedes escribir a <a href="mailto:gycdevelop@gmail.com">gycdevelop@gmail.com</a>.</p>
+
+    <h2>2. Qué hace la app con tu información</h2>
+
+    <h3>Puntuaciones y estadísticas</h3>
+    <p>La app guarda un pequeño registro en tu dispositivo: tus victorias, derrotas y empates contra el ordenador en cada juego, cuántas partidas de «Play &amp; Pass» has jugado y cuántas partidas has terminado desde el último vídeo recompensado. Todo eso se guarda localmente en el almacenamiento propio de la app (una base de datos local que Android mantiene privada para la aplicación). Nunca sale de tu móvil y desaparece al desinstalar la app.</p>
+
+    <h3>Tus ajustes</h3>
+    <p>La app recuerda si has silenciado el sonido. Esa preferencia también se guarda localmente.</p>
+
+    <h3>Qué no recogemos</h3>
+    <ul>
+      <li>Ni nombre, ni correo, ni teléfono, ni ningún dato de cuenta: no hay cuenta.</li>
+      <li>Ni ubicación, ni contactos, ni calendario, ni fotos, ni acceso a la cámara o al micrófono.</li>
+      <li>Ni analítica de uso, ni informes de errores, ni publicidad nuestra.</li>
+      <li>Ningún dato de juego sale del dispositivo: no hay juego online, ni clasificaciones, ni guardado en la nube.</li>
+    </ul>
+
+    <h2>3. Publicidad</h2>
+    <p>Paper Playtime es gratis y sigue siéndolo gracias a <strong>Google AdMob</strong>. La app muestra un solo tipo de anuncio: un <strong>vídeo recompensado opcional</strong>. Cada cinco partidas terminadas la app te <em>ofrece</em> un vídeo que desbloquea cinco partidas más; puedes rechazarlo y nada más cambia. No hay anuncios de banner, ni vídeos que interrumpan una partida en curso, ni publicidad en las primeras partidas.</p>
+    <p>Para mostrar y medir ese vídeo, Google y sus socios publicitarios pueden recoger y tratar:</p>
+    <ul>
+      <li>el identificador de publicidad de tu dispositivo (Advertising ID) y otros identificadores del dispositivo;</li>
+      <li>tu dirección IP y una ubicación aproximada derivada de ella;</li>
+      <li>datos técnicos del dispositivo y de la app (modelo, versión del sistema, idioma, versión de la app);</li>
+      <li>que un anuncio se ha solicitado, mostrado, completado o cerrado.</li>
+    </ul>
+    <p>Esos datos los recoge Google como responsable independiente, no nosotros: nosotros solo vemos informes agregados y anónimos de ingresos. Consulta la <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google la información de las apps que utilizan sus servicios</a>.</p>
+    <p><strong>Tus opciones.</strong> Puedes restablecer o eliminar tu identificador de publicidad y desactivar la publicidad personalizada en Android: <em>Ajustes → Privacidad → Anuncios</em> (el texto cambia según el dispositivo). En Android 12 y versiones posteriores puedes eliminar el identificador por completo, lo que detiene la publicidad personalizada. También puedes simplemente no pulsar «Ver un vídeo»: todos los juegos siguen funcionando sin él.</p>
+    <p><strong>EEE, Reino Unido y Suiza.</strong> Donde la ley exige consentimiento, la publicidad personalizada depende del consentimiento que des en el diálogo que muestran las herramientas de consentimiento de Google, y puedes cambiarlo o retirarlo ahí cuando quieras.</p>
+
+    <h2>4. Permisos que pide la app</h2>
+    <ul>
+      <li><strong>Internet y estado de la red:</strong> para cargar el vídeo recompensado.</li>
+      <li><strong>Identificador de publicidad (<code>AD_ID</code>):</strong> lo usa el SDK de anuncios de Google, descrito arriba.</li>
+    </ul>
+    <p>La app no pide acceso a tu cámara, micrófono, contactos, ubicación precisa ni archivos.</p>
+
+    <h2>5. Cesiones</h2>
+    <p>No vendemos tus datos ni los cedemos a nadie, porque no los tenemos. El único tercero implicado es Google, a través del SDK de AdMob descrito arriba. El modo «Play &amp; Pass» pasa el teléfono entre dos personas en la misma habitación; nada de eso pasa por internet.</p>
+
+    <h2>6. Menores</h2>
+    <p>Paper Playtime es una colección de juegos clásicos de uso general y no está dirigida a menores de 13 años. No recogemos conscientemente información personal de menores. Si crees que un menor ha facilitado información a través del SDK de publicidad, escríbenos y trasladaremos la solicitud a Google.</p>
+
+    <h2>7. Seguridad y conservación</h2>
+    <p>Tus puntuaciones y ajustes están en el almacenamiento privado de la app en tu dispositivo, protegidos por el sandbox de aplicaciones de Android. Nosotros no conservamos nada, así que no hay nada que podamos retener ni perder. Los datos que Google conserva para publicidad se rigen por sus propias políticas.</p>
+
+    <h2>8. Tus derechos</h2>
+    <p>Como no tenemos datos personales tuyos, no hay nada que podamos exportar, corregir o borrar en tu nombre: al desinstalar la app desaparece todo de tu dispositivo. Para los datos que Google conserva con fines publicitarios, usa los controles de privacidad de Google enlazados arriba. Si estás en el EEE, el Reino Unido, Suiza, California u otra región con derechos de protección de datos, puedes escribirnos igualmente a <a href="mailto:gycdevelop@gmail.com">gycdevelop@gmail.com</a> y te ayudaremos en lo que podamos.</p>
+
+    <h2>9. Cambios en esta política</h2>
+    <p>Si esta política cambia, cambia también la fecha de «última actualización» de la cabecera, y los cambios importantes se avisarán en las notas de la versión de la app en Google Play. Seguir usando la app después de un cambio significa que aceptas la política actualizada.</p>
+
+    <h2>10. Contacto</h2>
+    <p>gycdevelop-maker — <a href="mailto:gycdevelop@gmail.com">gycdevelop@gmail.com</a></p>
+
+    <p class="meta">Paper Playtime · <code>com.ivor.paperplaytime</code> · Política de privacidad actualizada el 21 de diciembre de 2026.</p>
+  </main>
+
+</div>
+
+<script>
+  (function () {
+    var en = document.getElementById('doc-en');
+    var es = document.getElementById('doc-es');
+    var btnEn = document.getElementById('btn-en');
+    var btnEs = document.getElementById('btn-es');
+
+    function show(lang) {
+      var spanish = lang === 'es';
+      en.hidden = spanish;
+      es.hidden = !spanish;
+      btnEn.setAttribute('aria-pressed', String(!spanish));
+      btnEs.setAttribute('aria-pressed', String(spanish));
+      document.documentElement.lang = lang;
+      document.title = spanish
+        ? 'Paper Playtime — Política de privacidad'
+        : 'Paper Playtime — Privacy Policy';
+      try { localStorage.setItem('ppt-legal-lang', lang); } catch (e) {}
+    }
+
+    btnEn.addEventListener('click', function () { show('en'); });
+    btnEs.addEventListener('click', function () { show('es'); });
+
+    var saved = null;
+    try { saved = localStorage.getItem('ppt-legal-lang'); } catch (e) {}
+    if (!saved) {
+      saved = (navigator.language || '').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+    }
+    show(saved === 'es' ? 'es' : 'en');
+  })();
+</script>
+</body>
+</html>
